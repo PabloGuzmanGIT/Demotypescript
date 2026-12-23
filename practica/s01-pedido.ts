@@ -1,5 +1,5 @@
 // Sesión 1 – Bloque 3 (Nivel 1): estados de un pedido en la cafetería
-import assertNever from "@/app/lib/utils/assert-never";
+import assertNever from "@/lib/utils/assert-never";
 type EstadoPedido =
   | { estado: "pendiente"; creadoEn: Date }
   | { estado: "preparando"; barista: string }

@@ -1,4 +1,4 @@
-import  assertNever from "@/app/lib/utils/assert-never";
+import  assertNever from "@/lib/utils/assert-never";
 
 type Transporte = 
 | { tipo: "bicicleta"; velocidad: number;  } 

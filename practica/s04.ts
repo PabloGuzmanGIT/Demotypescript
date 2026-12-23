@@ -5,7 +5,7 @@
 // 4. la funcion assertNever se encutre en la carpeta utils y se importa en el archivo s02.ts
 // 5. esto hara que el mensaje error sea detectado en desarrollo y no en tiempo de ejecucion, 
 //     lo que nos ayudara a detectar errores de manera temprana
-import assertNever from "@/app/lib/utils/assert-never";
+import assertNever from "@/lib/utils/assert-never";
 
 // type tipoTransporte =
 //   | { tipo: "bicicleta"; velocidad: number }
